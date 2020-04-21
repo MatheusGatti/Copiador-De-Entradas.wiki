@@ -1,1 +1,1 @@
-Welcome to the Copiador-De-Entradas wiki!
+Seja bem vindo(a) ao Wiki do Copiador de Entradas, aqui você encontrará tudo que precisa saber sobre como usá-lo.
